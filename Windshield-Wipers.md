@@ -17,3 +17,10 @@ Looks like it is a matter of taking off the plastic covers and checking voltages
 
 More to come when I get back to working on it.  Need it done before rainy season starts.
 
+
+Need to engage the switch because the wipers will not function if the hood latch indicator is not functioning:
+
+> You'll now need to engage the hood latch at the front of the car. The wipers will not function if the car senses that the hood is open. We need to cycle the new motor before installing it to the linkage. Use a screwdriver to push the catch down until it locks.
+
+https://www.pelicanparts.com/techarticles/Porsche-Cayenne/53-BODY-Wiper_Motor_Replacement/53-BODY-Wiper_Motor_Replacement.htm
+
