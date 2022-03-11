@@ -15,3 +15,30 @@ https://www.justanswer.com/car/1x7bk-2004-porsche-cayenne-engine-coolant-externa
 
 
 
+----
+
+Procedure
+
+1. Remove the plastic covers around the engine
+2. You can remove the rubber hood gasket or just move it around
+3. Remove the front engine cover - the one that says V8
+3. Take out the black screws for the air intake 
+    - There are 2 in the middle
+    - There are 2 each on the left and right side
+4. Remove the MAF sensors to remove the pipe. there are 2, one on left and one on right - you have to push down then up
+    - you can just remove the driver side
+5. Remove the vacuum hose that is under the intake
+    - squeeze and pull down
+6. Move the intake so that it is out of the way, you can leave the passenger side MAF
+    - you now expose the throttle body
+7. Remove the secondary intake pumps
+    - there are 2 secondary intakes, one on driver and another on passenger
+    - there are 3 torx screws
+    - they are 3 long torx screws on each pump
+8. Remove the cylinder engine covers
+    - there are 2 one on passenger and one on driver side
+    - there are 4 screws torx that hold it in
+    - remove the 4 torx screws they are short torx screws
+    - you can remove the driver side
+    - on the passenger side there is the top engine mount that has to be removed
+    - top engine mount is a large double star or large torx bit and 16mm bolt on the other side
