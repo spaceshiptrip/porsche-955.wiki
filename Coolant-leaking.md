@@ -2,15 +2,12 @@ Not sure where it is leaking but might need to replace plastic coolant pipes:
 
 https://integrityfirstauto.com/porsche-cayenne-under-intake-engine-coolant-leak/
 
-Parts look like in the $200 
+Parts:
 
-Kit on Amazon: [Coolant Pipe Upgrade](https://www.amazon.com/Aluminum-Coolant-Upgrade-94810605906-2003-2006/dp/B0863NRRXL/ref=sr_1_2?crid=XHABTF7SK5Z9&keywords=Engine+Coolant+Pipe+Kit+for+Porsche+Porsche+Cayenne+2003-2006&qid=1647027711&s=automotive&sprefix=engine+coolant+pipe+kit+for+porsche+porsche+cayenne+2003-2006%2Cautomotive%2C240&sr=1-2)
+* Kit on Amazon: [Coolant Pipe Upgrade](https://www.amazon.com/Aluminum-Coolant-Upgrade-94810605906-2003-2006/dp/B0863NRRXL/ref=sr_1_2?crid=XHABTF7SK5Z9&keywords=Engine+Coolant+Pipe+Kit+for+Porsche+Porsche+Cayenne+2003-2006&qid=1647027711&s=automotive&sprefix=engine+coolant+pipe+kit+for+porsche+porsche+cayenne+2003-2006%2Cautomotive%2C240&sr=1-2)
    - this has the necessary gaskets and upgraded pipes and connectors
-
-[Thermostat](https://www.amazon.com/Motorad-459-180-Thermostat/dp/B000CJ2US4/ref=sr_1_1?qid=1647027989&s=automotive&sr=1-1&vehicle=2004-2-19-1--9-6-6-8084-2089-1-1-546-9-4&vehicleName=2004+Porsche+Cayenne)
-
-
-[Upper Engine Mount](https://www.amazon.com/NewYall-Engine-Torque-Damper-Torsion/dp/B0872V93JQ/ref=sr_1_4?crid=309J1D00SYGRZ&keywords=porsche+cayenne+s+2004+upper+motor+mount&qid=1647035587&replacementKeywords=s+upper+motor+mount&sprefix=porsche+cayenne+s+2004+upper+motor+moun%2Caps%2C135&sr=8-4&vehicle=2004-2-19------------&vehicleName=2004+Porsche+Cayenne)
+* [Thermostat](https://www.amazon.com/Motorad-459-180-Thermostat/dp/B000CJ2US4/ref=sr_1_1?qid=1647027989&s=automotive&sr=1-1&vehicle=2004-2-19-1--9-6-6-8084-2089-1-1-546-9-4&vehicleName=2004+Porsche+Cayenne)
+* [Upper Engine Mount](https://www.amazon.com/NewYall-Engine-Torque-Damper-Torsion/dp/B0872V93JQ/ref=sr_1_4?crid=309J1D00SYGRZ&keywords=porsche+cayenne+s+2004+upper+motor+mount&qid=1647035587&replacementKeywords=s+upper+motor+mount&sprefix=porsche+cayenne+s+2004+upper+motor+moun%2Caps%2C135&sr=8-4&vehicle=2004-2-19------------&vehicleName=2004+Porsche+Cayenne)
 
 
 YouTube to replace:
