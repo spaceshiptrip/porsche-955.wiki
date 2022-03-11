@@ -46,3 +46,7 @@ Procedure
     - you can remove the driver side
     - on the passenger side there is the top engine mount that has to be removed
     - top engine mount is a large double star or large torx bit and 16mm bolt on the other side
+9. removed the top engine mount
+    - large torx + 16 or 17mm socket **BE CAREFUL NOT TO STRIP THE TORX SIDE IT IS ALUMINUM AND SOFT**
+    - remove the other end of the top engine mount that is attached to the chassis and not the engine - 16 or 17mm socket
+10. Remove the engine cover - there were 2 wire ties connected to the 1st (closest to firewall) and 3rd arm of engine cover, probably used to hold the ignition coil wires in place
