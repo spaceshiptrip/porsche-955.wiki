@@ -5,6 +5,9 @@ https://integrityfirstauto.com/porsche-cayenne-under-intake-engine-coolant-leak/
 Parts look like in the $200 
 
 Kit on Amazon: [Coolant Pipe Upgrade](https://www.amazon.com/Aluminum-Coolant-Upgrade-94810605906-2003-2006/dp/B0863NRRXL/ref=sr_1_2?crid=XHABTF7SK5Z9&keywords=Engine+Coolant+Pipe+Kit+for+Porsche+Porsche+Cayenne+2003-2006&qid=1647027711&s=automotive&sprefix=engine+coolant+pipe+kit+for+porsche+porsche+cayenne+2003-2006%2Cautomotive%2C240&sr=1-2)
+   - this has the necessary gaskets and upgraded pipes and connectors
+
+[Thermostat](https://www.amazon.com/Motorad-459-180-Thermostat/dp/B000CJ2US4/ref=sr_1_1?qid=1647027989&s=automotive&sr=1-1&vehicle=2004-2-19-1--9-6-6-8084-2089-1-1-546-9-4&vehicleName=2004+Porsche+Cayenne)
 
 YouTube to replace:
 https://www.youtube.com/watch?v=2o5gv-J8XFA
