@@ -12,6 +12,7 @@ March 25, 2022
 
 * Todo
   * Drain the coolant
+    * [Drain tips](https://www.youtube.com/watch?v=B4crUfkNQUc)
   * Check coolant system pressure to see if there are any leaks
   * Change the water pump
   * Change the thermostat
