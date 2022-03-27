@@ -1,4 +1,13 @@
-March 25, 2022
+## March 26, 2022
+* Completed today:
+  * Successfully drained radiator and overflow tank
+
+* Todo
+  * Perform pressure test of coolant system to check if there are any leaks
+  * Replace starter
+
+
+## March 25, 2022
 * Completed today:
   * Removed intake manifold
 
